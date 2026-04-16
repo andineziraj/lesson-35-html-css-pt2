@@ -1,0 +1,15 @@
+.slide{
+    width: 100%;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.next {
+    right: 0px;
+}
+
